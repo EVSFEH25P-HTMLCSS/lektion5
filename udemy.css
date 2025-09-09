@@ -1,0 +1,67 @@
+body {
+  padding: 0;
+  margin: 0;
+}
+
+#app {
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+}
+
+#banner-section {
+  background-color: lightgreen;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  padding: 0.5rem 1.5rem;
+}
+
+nav {
+  background-color: lightcoral;
+  display: grid;
+  grid-template-columns: auto auto 1fr repeat(7, auto);
+  gap: 0.5rem;
+  padding: 0.5rem;
+  align-items: center;
+}
+
+nav input {
+  width: 100%;
+  min-width: 10rem;
+}
+
+#hero-section {
+  background-color: lightskyblue;
+  display: flex;
+  justify-content: center;
+  padding: 1rem;
+}
+
+#hero-section > div {
+  max-width: 700px;
+  display: grid;
+  grid-template-columns: 5fr 4fr 1fr;
+  gap: 1rem;
+}
+
+#hero-section img {
+  border-radius: 1rem;
+}
+
+#courses-preview-section {
+  background-color: lightsalmon;
+}
+
+footer {
+  background-color: lightslategray;
+}

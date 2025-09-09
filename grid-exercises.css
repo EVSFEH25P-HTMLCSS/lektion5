@@ -1,0 +1,147 @@
+#exercise1 {
+  display: grid;
+  grid-template-columns: 5rem 5rem;
+}
+
+#exercise2 {
+  display: grid;
+  grid-template-columns: repeat(27, auto);
+}
+
+#exercise3 {
+  display: grid;
+  grid-template-columns: auto auto auto auto;
+}
+
+#exercise4 {
+  display: grid;
+  grid-auto-flow: column;
+  grid-template-rows: 1rem 1rem 1rem 1rem;
+}
+
+#exercise5 {
+  display: grid;
+  grid-template-columns: 1rem 1rem 1rem 1rem 1fr 1rem;
+}
+
+#exercise6 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-areas:
+    "three two one"
+    "six five four"
+    "nine eight seven"
+    "_ _ ten";
+}
+
+#exercise6 > div:nth-child(1) {
+  grid-area: one;
+}
+
+#exercise6 > div:nth-child(2) {
+  grid-area: two;
+}
+
+#exercise6 > div:nth-child(3) {
+  grid-area: three;
+}
+
+#exercise6 > div:nth-child(4) {
+  grid-area: four;
+}
+
+#exercise6 > div:nth-child(5) {
+  grid-area: five;
+}
+
+#exercise6 > div:nth-child(6) {
+  grid-area: six;
+}
+
+#exercise6 > div:nth-child(7) {
+  grid-area: seven;
+}
+
+#exercise6 > div:nth-child(8) {
+  grid-area: eight;
+}
+
+#exercise6 > div:nth-child(9) {
+  grid-area: nine;
+}
+
+#exercise6 > div:nth-child(10) {
+  grid-area: ten;
+}
+
+#exercise7 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 0.2rem;
+}
+
+#exercise7 > div {
+  background-color: lightgreen;
+  text-align: center;
+}
+
+#exercise7 > div:nth-child(1) {
+  grid-column-start: 1;
+  grid-column-end: 4;
+}
+
+#exercise7 > div:nth-child(2) {
+  grid-column-start: 1;
+  grid-column-end: 4;
+}
+
+#exercise7 > div:nth-child(3) {
+  grid-column-start: 1;
+  grid-column-end: 4;
+}
+
+#exercise8 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+#exercise8 > .color {
+  background-color: lightcoral;
+  text-align: center;
+}
+
+#exercise9 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border: 1px solid lightgreen;
+  padding: 0.2rem;
+  gap: 0.2rem;
+}
+
+#exercise9 > .group {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border: 1px solid lightgreen;
+  padding: 0.2rem;
+  gap: 0.2rem;
+}
+
+#exercise9 > .group > div {
+  background-color: lightgreen;
+  text-align: center;
+}
+
+#exercise9 > .group > div:nth-child(1) {
+  grid-column-start: 1;
+  grid-column-end: 4;
+}
+
+#exercise9 > .group > div:nth-child(5) {
+  grid-column-start: 1;
+  grid-column-end: 4;
+}
+
+#exercise9 > .group > div:nth-child(6) {
+  grid-column-start: 1;
+  grid-column-end: 4;
+}
